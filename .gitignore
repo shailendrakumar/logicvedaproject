@@ -1,0 +1,14 @@
+
+# Data files
+data/
+*.parquet
+*.duckdb
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.DS_Store
