@@ -1,0 +1,22 @@
+1. Repository setup
+   - Create team GitHub repository.
+   - Add all four members.
+   - Protect main.
+   - Configure branches and pull requests.
+   - Create README and requirements.
+2. Week 1 – Data foundation
+   - Download NYC TLC sample Parquet data and taxi zone lookup.
+   - Build ingestion pipeline.
+   - Implement data validation.
+   - Create DuckDB warehouse.
+3. Week 1 – Analytics foundation
+   - Define business metrics centrally.
+   - Create SQL fact and dimension tables.
+   - Build initial tests.
+   - Configure GitHub Actions.
+4. Week 1 – Check-ins and review
+   - Complete four assigned tasks.
+   - Commit working code.
+   - Open pull requests.
+   - Record check-in evidence.
+   - Prepare a short progress demonstration.
