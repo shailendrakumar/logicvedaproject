@@ -1,0 +1,91 @@
+version: 1
+dataset: GVFPC monthly transactions
+
+columns:
+  - name: TXN_NO
+    required: true
+    checks:
+      - not_empty
+
+  - name: TXN_DATE
+    required: true
+    checks:
+      - valid_date
+
+  - name: TYPE
+    required: true
+    checks:
+      - not_empty
+
+  - name: PARTY_CODE
+    required: false
+    checks:
+      - no_whitespace_if_present
+
+  - name: PARTY_NAME
+    required: true
+    checks:
+      - not_empty
+
+  - name: MOBILE
+    required: false
+    checks:
+      - valid_mobile_characters_if_present
+
+  - name: VILLAGE
+    required: false
+    checks:
+      - no_whitespace_if_present
+
+  - name: VARIETY
+    required: true
+    checks:
+      - not_empty
+
+  - name: GRADE
+    required: true
+    checks:
+      - not_empty
+
+  - name: QTY
+    required: true
+    checks:
+      - numeric
+      - greater_than_zero
+
+  - name: UNIT
+    required: true
+    checks:
+      - not_empty
+
+  - name: RATE
+    required: true
+    checks:
+      - numeric
+      - non_negative
+
+  - name: AMOUNT
+    required: true
+    checks:
+      - numeric
+      - non_negative
+
+  - name: MARKET
+    required: false
+    checks:
+      - no_whitespace_if_present
+
+  - name: PAY_DATE
+    required: false
+    checks:
+      - valid_date_if_present
+
+  - name: REMARKS
+    required: false
+    checks:
+      - no_whitespace_if_present
+
+  - name: CHAWL_NO
+    required: false
+    checks:
+      - no_whitespace_if_present

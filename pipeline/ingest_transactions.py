@@ -1,6 +1,7 @@
 
 from pathlib import Path
 import hashlib
+import subprocess
 
 import duckdb
 import pandas as pd
@@ -271,6 +272,20 @@ def main():
         raise RuntimeError("One or more raw file checksums changed.")
 
     print("\nTRANSACTION INGESTION COMPLETED SUCCESSFULLY.")
+
+    # Run transaction validation after successful ingestion.
+    print("\nStarting automatic transaction validation...")
+
+    subprocess.run(
+        [
+            __import__("sys").executable,
+            "-m",
+            "pipeline.validate_transactions"
+        ],
+        cwd=PROJECT_ROOT,
+        check=True
+    )
+
 
 
 if __name__ == "__main__":
