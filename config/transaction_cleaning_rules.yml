@@ -1,0 +1,124 @@
+version: "1.0"
+
+project: "HarvestIQ"
+
+quantity:
+  standard_unit: "QTL"
+
+  conversions:
+    QTL:
+      multiplier: 1.0
+      divisor: 1.0
+
+    KG:
+      multiplier: 1.0
+      divisor: 100.0
+
+    BAGS:
+      multiplier: 0.5
+      divisor: 1.0
+
+    GONYA:
+      multiplier: 0.5
+      divisor: 1.0
+
+  default_bag_weight_kg: 50.0
+  default_gonya_weight_kg: 50.0
+  remark_override_required: true
+  ambiguous_override_action: "SET_ASIDE"
+
+rate:
+  standard_unit: "PER_QTL"
+  threshold: 100.0
+  below_threshold_multiplier: 100.0
+  otherwise_multiplier: 1.0
+
+amount:
+  source_amount_column: "AMOUNT"
+  preserve_source_amount: true
+  calculate_separate_analytical_amount: true
+  overwrite_source_amount: false
+  mismatch_action: "FLAG_FOR_REVIEW"
+  bank_reconciliation_available: false
+
+transactions:
+  provisional_procurement_types:
+    - "PURCHASE"
+    - "PUR"
+    - "KHAREDI"
+
+  provisional_sales_types:
+    - "SALE"
+    - "VIKRI"
+
+  type_mapping_status: "PROVISIONAL_REQUIRES_CLIENT_CONFIRMATION"
+
+duplicates:
+  exact_duplicate_action: "SET_ASIDE"
+  conflicting_transaction_id_action: "SET_ASIDE_ALL_CONFLICTING_ROWS"
+  duplicate_review_action: "SET_ASIDE_FOR_REVIEW"
+
+test_records:
+  action: "SET_ASIDE"
+
+identity:
+  official_member_register_available: false
+  generate_farmer_ids_without_verified_mapping: false
+  unresolved_identity_action: "KEEP_FARMER_ID_NULL_AND_FLAG"
+  store_identity_mapping_inside_git: false
+
+privacy:
+  exclude_columns:
+    - "PARTY_NAME"
+    - "MOBILE"
+    - "VILLAGE"
+    - "REMARKS"
+    - "PARTY_ADDRESS"
+    - "ADDRESS"
+
+  allow_farmer_code_only_in_approved_outputs: true
+  raw_files_must_remain_unchanged: true
+
+processing:
+  allowed_statuses:
+    - "LOADED"
+    - "LOADED_WITH_CORRECTION"
+    - "SET_ASIDE"
+
+  require_every_source_row_accounted_for: true
+
+clean_schema:
+  transactions_clean:
+    description: "Standardized transaction records without direct farmer personal information"
+    columns:
+      - {name: ROW_REF, type: VARCHAR, nullable: false}
+      - {name: TXN_NO, type: VARCHAR, nullable: true}
+      - {name: TXN_DATE, type: DATE, nullable: false}
+      - {name: TRANSACTION_TYPE, type: VARCHAR, nullable: false}
+      - {name: TRANSACTION_CATEGORY, type: VARCHAR, nullable: true}
+      - {name: FARMER_ID, type: VARCHAR, nullable: true}
+      - {name: VARIETY, type: VARCHAR, nullable: false}
+      - {name: GRADE, type: VARCHAR, nullable: false}
+      - {name: QTY_QTL, type: DOUBLE, nullable: false}
+      - {name: UNIT, type: VARCHAR, nullable: false}
+      - {name: RATE_QTL, type: DOUBLE, nullable: false}
+      - {name: SOURCE_AMOUNT, type: DOUBLE, nullable: false}
+      - {name: CALCULATED_AMOUNT, type: DOUBLE, nullable: false}
+      - {name: AMOUNT_MISMATCH, type: BOOLEAN, nullable: false}
+      - {name: MARKET, type: VARCHAR, nullable: true}
+      - {name: PAY_DATE, type: DATE, nullable: true}
+      - {name: SOURCE_FILE, type: VARCHAR, nullable: false}
+      - {name: SOURCE_MONTH, type: VARCHAR, nullable: false}
+      - {name: PROCESSING_STATUS, type: VARCHAR, nullable: false}
+
+  transactions_set_aside:
+    description: "Excluded records with safe references and documented reasons"
+    columns:
+      - {name: ROW_REF, type: VARCHAR, nullable: false}
+      - {name: TXN_NO, type: VARCHAR, nullable: true}
+      - {name: TXN_DATE, type: DATE, nullable: true}
+      - {name: SOURCE_FILE, type: VARCHAR, nullable: false}
+      - {name: SOURCE_MONTH, type: VARCHAR, nullable: false}
+      - {name: EXCEPTION_TYPE, type: VARCHAR, nullable: false}
+      - {name: REASON, type: VARCHAR, nullable: false}
+      - {name: PROCESSING_STATUS, type: VARCHAR, nullable: false}

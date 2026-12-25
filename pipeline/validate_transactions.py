@@ -106,9 +106,11 @@ def validate_column(df, rule):
 
 
 def identify_exceptions(df):
-    exceptions = []
+    """
+    Create privacy-safe exception records.
+    Personal and free-text source fields are inspected in memory only.
+    """
 
-    # Exact duplicate rows: compare original 17 transaction fields.
     source_columns = [
         column for column in df.columns
         if column not in ("SOURCE_FILE", "SOURCE_MONTH")
@@ -119,39 +121,76 @@ def identify_exceptions(df):
         keep=False
     )
 
-    # Conflicting transaction IDs: same ID, different source values.
-    txn_counts = df.groupby("TXN_NO", dropna=False).size()
-    duplicate_ids = set(txn_counts[txn_counts > 1].index)
+    unique_rows = df.drop_duplicates(subset=source_columns)
 
-    for index, row in df.iterrows():
+    conflicting_ids = set(
+        unique_rows.groupby("TXN_NO", dropna=False)
+        .size()
+        .loc[lambda counts: counts > 1]
+        .index
+    )
+
+    txn_counts = df.groupby("TXN_NO", dropna=False).size()
+    repeated_ids = set(txn_counts[txn_counts > 1].index)
+
+    reason_text = {
+        "EXACT_DUPLICATE_ROW":
+            "All original transaction fields match another row.",
+        "CONFLICTING_TRANSACTION_ID":
+            "Transaction ID is associated with multiple distinct source rows.",
+        "DUPLICATE_TRANSACTION_ID_REVIEW":
+            "Transaction ID is repeated and requires review.",
+        "POSSIBLE_TEST_OR_DEMO_RECORD":
+            "A test/demo indicator was detected in a private source field."
+    }
+
+    exceptions = []
+
+    for position, (_, row) in enumerate(df.iterrows(), start=1):
         reasons = []
 
-        if exact_mask.loc[index]:
+        if exact_mask.iloc[position - 1]:
             reasons.append("EXACT_DUPLICATE_ROW")
 
-        if row["TXN_NO"] in duplicate_ids:
-            reasons.append("DUPLICATE_TRANSACTION_ID")
+        txn_id = row["TXN_NO"]
 
-        name = str(row["PARTY_NAME"]).strip().lower()
-        remarks = str(row["REMARKS"]).strip().lower()
+        if txn_id in conflicting_ids:
+            reasons.append("CONFLICTING_TRANSACTION_ID")
+        elif txn_id in repeated_ids and not exact_mask.iloc[position - 1]:
+            reasons.append("DUPLICATE_TRANSACTION_ID_REVIEW")
+
+        # Inspect private fields without exporting their contents.
+        name = str(row.get("PARTY_NAME", "")).strip().lower()
+        remarks = str(row.get("REMARKS", "")).strip().lower()
 
         if re.search(r"\b(test|demo)\b", name + " " + remarks):
             reasons.append("POSSIBLE_TEST_OR_DEMO_RECORD")
 
         if reasons:
-            record = row.to_dict()
-            record["EXCEPTION_TYPE"] = "; ".join(reasons)
-            record["REASON"] = "; ".join(
-                {
-                    "EXACT_DUPLICATE_ROW": "All original transaction fields match another row.",
-                    "DUPLICATE_TRANSACTION_ID": "Transaction ID occurs more than once; review for conflict.",
-                    "POSSIBLE_TEST_OR_DEMO_RECORD": "Party name or remarks contains test/demo keyword."
-                }[reason]
-                for reason in reasons
-            )
-            exceptions.append(record)
+            exceptions.append({
+                "ROW_REF": f"ROW-{position:06d}",
+                "TXN_NO": str(txn_id),
+                "TXN_DATE": str(row["TXN_DATE"]),
+                "SOURCE_FILE": str(row["SOURCE_FILE"]),
+                "SOURCE_MONTH": str(row["SOURCE_MONTH"]),
+                "EXCEPTION_TYPE": "; ".join(reasons),
+                "REASON": "; ".join(
+                    reason_text[reason] for reason in reasons
+                )
+            })
 
-    return pd.DataFrame(exceptions)
+    return pd.DataFrame(
+        exceptions,
+        columns=[
+            "ROW_REF",
+            "TXN_NO",
+            "TXN_DATE",
+            "SOURCE_FILE",
+            "SOURCE_MONTH",
+            "EXCEPTION_TYPE",
+            "REASON"
+        ]
+    )
 
 
 def main():
@@ -215,19 +254,29 @@ def main():
         index=False
     )
 
-    processing = df[["TXN_NO", "TXN_DATE", "SOURCE_FILE", "SOURCE_MONTH"]].copy()
-    processing["COLUMN_VALIDATION_STATUS"] = [
-        "FAIL" if invalid else "PASS"
-        for invalid in row_invalid
-    ]
+    processing = pd.DataFrame({
+        "ROW_REF": [
+            f"ROW-{position:06d}"
+            for position in range(1, len(df) + 1)
+        ],
+        "TXN_NO": df["TXN_NO"].astype(str).tolist(),
+        "TXN_DATE": df["TXN_DATE"].astype(str).tolist(),
+        "SOURCE_FILE": df["SOURCE_FILE"].astype(str).tolist(),
+        "SOURCE_MONTH": df["SOURCE_MONTH"].astype(str).tolist(),
+        "COLUMN_VALIDATION_STATUS": [
+            "FAIL" if invalid else "PASS"
+            for invalid in row_invalid
+        ]
+    })
 
-    exception_ids = set(
-        exceptions_df["TXN_NO"].astype(str)
-    ) if not exceptions_df.empty else set()
+    exception_refs = set(exceptions_df["ROW_REF"])
 
-    processing["EXCEPTION_STATUS"] = processing["TXN_NO"].astype(str).apply(
-        lambda value: "REVIEW_REQUIRED"
-        if value in exception_ids else "NO_EXCEPTION"
+    processing["EXCEPTION_STATUS"] = processing["ROW_REF"].apply(
+        lambda value: (
+            "REVIEW_REQUIRED"
+            if value in exception_refs
+            else "NO_EXCEPTION"
+        )
     )
 
     processing["PROCESSING_STATUS"] = processing.apply(
