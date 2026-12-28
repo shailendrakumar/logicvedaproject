@@ -93,10 +93,12 @@ clean_schema:
     columns:
       - {name: ROW_REF, type: VARCHAR, nullable: false}
       - {name: TXN_NO, type: VARCHAR, nullable: true}
+      - {name: SOURCE_TYPE, type: VARCHAR, nullable: false}
       - {name: TXN_DATE, type: DATE, nullable: false}
       - {name: TRANSACTION_TYPE, type: VARCHAR, nullable: false}
       - {name: TRANSACTION_CATEGORY, type: VARCHAR, nullable: true}
       - {name: FARMER_ID, type: VARCHAR, nullable: true}
+      - {name: IDENTITY_STATUS, type: VARCHAR, nullable: false}
       - {name: VARIETY, type: VARCHAR, nullable: false}
       - {name: GRADE, type: VARCHAR, nullable: false}
       - {name: QTY_QTL, type: DOUBLE, nullable: false}

@@ -113,7 +113,7 @@ def identify_exceptions(df):
 
     source_columns = [
         column for column in df.columns
-        if column not in ("SOURCE_FILE", "SOURCE_MONTH")
+        if column not in ("SOURCE_FILE", "SOURCE_MONTH", "SOURCE_ROW_NUMBER")
     ]
 
     exact_mask = df.duplicated(
@@ -168,7 +168,7 @@ def identify_exceptions(df):
 
         if reasons:
             exceptions.append({
-                "ROW_REF": f"ROW-{position:06d}",
+                "ROW_REF": f"{row["SOURCE_FILE"]}::{int(row["SOURCE_ROW_NUMBER"]):06d}",
                 "TXN_NO": str(txn_id),
                 "TXN_DATE": str(row["TXN_DATE"]),
                 "SOURCE_FILE": str(row["SOURCE_FILE"]),
@@ -211,12 +211,17 @@ def main():
 
     try:
         df = con.execute(
-            "SELECT * FROM transactions_raw"
+            """
+            SELECT * FROM transactions_raw
+            ORDER BY SOURCE_FILE, SOURCE_ROW_NUMBER
+            """
         ).df()
     finally:
         con.close()
 
-    required_columns = {rule["name"] for rule in rules}
+    required_columns = {rule["name"] for rule in rules} | {
+        "SOURCE_FILE", "SOURCE_MONTH", "SOURCE_ROW_NUMBER"
+    }
     missing_columns = required_columns - set(df.columns)
 
     if missing_columns:
@@ -256,8 +261,8 @@ def main():
 
     processing = pd.DataFrame({
         "ROW_REF": [
-            f"ROW-{position:06d}"
-            for position in range(1, len(df) + 1)
+            f"{row.SOURCE_FILE}::{int(row.SOURCE_ROW_NUMBER):06d}"
+            for row in df.itertuples(index=False)
         ],
         "TXN_NO": df["TXN_NO"].astype(str).tolist(),
         "TXN_DATE": df["TXN_DATE"].astype(str).tolist(),

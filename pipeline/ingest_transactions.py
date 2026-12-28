@@ -84,6 +84,8 @@ def main():
 
         source_rows = len(df)
 
+        df["SOURCE_ROW_NUMBER"] = range(1, source_rows + 1)
+
         # Extract month from filename
         source_month = file_path.stem.replace(
             "GVFPC_txn_", ""
