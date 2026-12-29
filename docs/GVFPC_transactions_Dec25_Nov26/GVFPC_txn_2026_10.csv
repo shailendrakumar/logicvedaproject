@@ -1,0 +1,198 @@
+TXN_NO,TXN_DATE,TYPE,PARTY_CODE,PARTY_NAME,MOBILE,VILLAGE,VARIETY,GRADE,QTY,UNIT,RATE,AMOUNT,MARKET,PAY_DATE,REMARKS,CHAWL_NO
+GV13443,29-Oct-26,sale,,Om Sai Onion Co,,,Unhal,B,960,Bags,2760,1323849,Direct (export),7-Nov-26,advance adj,
+GV13407,13/10/26,Kharedi,F1375,Lata More,9899119881,Malegaon Camp,Kharif Red,B grade,5000,Kg,2860,143103,,22-10-2026,chawl stock,c2
+GV13397,2026-10-17,purchase,F1310,Suresh Gaikwad,9217871063,Umrane,Unhal,Golti,50,Qtl,16.91,84571,Umrane centre,07-11-2026,moisture,C1
+GV13414,1-Oct-26,Purchase,,Balu Shewale,9728730975,Lasalgaon,Rabi,Super,3000,Kg,29.75,89236,,06/10/26,rain damage,c2
+GV13370,16-10-2026,Purchase,F1162,Anil Bhamre,9588093569,Niphad,Kharif Red,C,500,Kg,1560,7807,Umrane centre,,chawl stock,C3
+GV13430,2026-10-06,SALE,B04,Shree Om Traders,,,Garva,B grade,300,Bags,2560,384607,Pimpalgaon,07-10-2026,rain damage,
+GV13434,2026-10-18,sale,B02,Shri Om Traders,,,Red,B grade,90,Qtl,2780,249869,Direct (export),2026-10-25,advance adj,
+GV13378,09-10-2026,PUR,F1053,Sopan Shewale,9629075412,Lasalgaon,Kharif Red,Golta,2500,Kg,2360,59072,Deola centre,2026-10-24,advance adj,C2
+GV13424,31-10-2026,Purchase,F1380,Lata More,9965927688,Lasalgaon,Unhali,A,160,Gonya,29.85,238838,Chandwad centre,15-11-2026,rain damage,C3
+GV13400,20/10/26,purchase,F1167,Savita Pawar,9968247698,Malegaon Camp,Garva,B grade,2000,Kg,2880,57578,Deola centre,22-10-2026,chawl stock,C1
+GV13293,10-10-2026,PUR,F1138,Dattatray Gaikwad,9326957512,Niphad,Rabi,Chhatan,80,Gonya,1710,68520,Deola centre,17-10-2026,rejected 2 bags,
+GV13306,03-10-2026,Kharedi,F1013,Lata Gaikwad,9468979779,Vadner Bhairav,Unhal,Chhatan,15,Qtl,1690,25404,Chandwad centre,2026-10-12,moisture,c2
+GV13401,23-Oct-26,Kharedi,F1367,Anil Patil,9389477097,Niphad,Rabi,Medium,1500,Kg,2780,41709,Chandwad centre,01/11/26,,
+GV13337,28-10-2026,PUR,F1285,Lata Gaikwad,9822418913,Vinchur,Lal,Gola,30,Bags,3090,46332,,,chawl stock,
+GV13330,07-10-2026,Kharedi,F1093,Savita Pawar,9477006641,Pimpalgaon Baswant,Unhali,Small,4000,Kg,1510,60307,Chandwad centre,22/10/26,,C1
+GV13340,2026-10-08,Kharedi,F1256,Shankar Shinde,9609360503,Kalwan,Red,A grade,10,Qtl,29.3,29301,Chandwad centre,,,Chawl-4
+GV13325,2026-10-30,PUR,F1047,Ganesh Holkar,,Vinchur,Unhali,A,40,Bags,3270,65336,,02-11-2026,rejected 2 bags,Chawl-4
+GV13295,15-10-2026,Purchase,F1150,Sunita Pawar,9850534614,Satana,Garva,Medium,80,Qtl,2860,229164,Deola centre,24/10/26,chawl stock,C2
+GV13354,2026-10-21,Kharedi,F1204,Balu Jadhav,9407466211,Chandwad,RED,Golta,160,Bags,2730,218334,Chandwad centre,26-Oct-26,,C1
+GV13270,2026-10-13,purchase,F1307,Nana Pawar,9294865792,Vadner Bhairav,Red,B,1000,Kg,2810,28074,Deola centre,2026-10-25,,
+GV13284,7-Oct-26,Kharedi,F1283,Sunita Bhamre,,Lasalgaon,Kharif Red,Super,4000,Kg,3070,122635,Chandwad centre,2026-10-14,chawl stock,C2
+GV13326,31-10-2026,purchase,F1069,Ganesh Ahire,9438062158,Lasalgaon,Lal,Golta,1000,Kg,2610,261480,Deola centre,2026-11-09,,C1
+GV13413,24-10-2026,Kharedi,F1261,Kavita Jadhav,9519668737,Vinchur,Garva,Medium,30,Gonya,2540,38044,,31/10/26,,
+GV13438,10-10-2026,Sale,B05,Kolkata buyer (Sanjay),,,Kharif Red,A grade,360,Bags,35.34,636146,Pimpalgaon,12-Oct-26,,
+GV13440,19/10/26,SALE,B06,Om Sai Onion Co,,,RED,Super,360,Qtl,3160,1137020,Direct (export),20-10-2026,moisture,
+GV13355,06/10/26,PUR,F1213,Mahesh Patil,9939553345,Dabhadi,Lal,A,6000,Kg,2910,174392,Umrane centre,2026-10-09,rejected 2 bags,C3
+GV13372,12-10-2026,purchase,F1324,Lata Bhamre,9479800772,Satana,RED,Super,40,Qtl,3340,133544,Deola centre,2026-10-14,,C1
+GV13359,2026-10-21,Kharedi,F1165,Vijay Gaikwad,,Lasalgaon,RED,A,15,Qtl,3200,47942,,2026-11-11,moisture,C3
+GV13415,07-10-2026,PUR,F1095,Lata More,9125695090,Malegaon Camp,Lal,Chhatan,10,Qtl,1810,18104,Chandwad centre,2026-10-19,,C2
+GV13344,19-10-2026,purchase,F1194,Kishor Gaikwad,9677977188,Deola,Red,Super,40,Gonya,31.55,63101,Deola centre,,,C1
+GV13371,24-Oct-26,PUR,F1189,Rajendra Pawar,9183834451,Deola,Red,Super,8000,Kg,3410,272744,Deola centre,,,
+GV13363,2026-10-17,purchase,F1279,Ganesh Holkar,,Satana,Unhal,Super,10,Qtl,31.36,31360,Umrane centre,18/10/26,rejected 2 bags,C2
+GV13428,29-Oct-26,Kharedi,F1190,Balu Shewale,9728730975,Lasalgaon,Rabi,Chhatan,30,Qtl,17.99,53970,Deola centre,29-10-2026,,
+GV13439,31-10-2026,sale,,Om Sai Onion Co,,,Kharif Red,A grade,600,Bags,3160,947737,Direct (export),12/11/26,,
+GV13447,11-10-2026,SALE,B05,Kolkata buyer (Sanjay),,,RED,Gola,6000,Kg,35.76,214542,Chandwad,2026-11-01,,
+GV13381,07/10/26,PUR,F1180,Savita Gaikwad,9764455376,Pimpalgaon Baswant,RED,55mm+,5000,Kg,3300,164802,Umrane centre,09/10/26,advance adj,c2
+GV13391,2026-10-27,Purchase,F1209,Ramesh Sonawane,,Vadner Bhairav,Unhal,Golti,80,Bags,15.5,62001,Deola centre,08-11-2026,advance adj,
+GV13288,06-10-2026,Kharedi,F1381,Meena Holkar,9910378977,Chandwad,Unhali,C,80,Qtl,15.46,123719,Umrane centre,06-10-2026,,C1
+GV13419,11-Oct-26,Purchase,F1024,Rohini Jadhav,9282728207,Pimpalgaon Baswant,Red,B grade,30,Bags,2810,42116,,2026-10-16,,
+GV13279,21-10-2026,PUR,F1227,Dattatray More,,Satana,Garva,Gola,20,Gonya,3320,33229,Umrane centre,2026-11-11,,Chawl-4
+GV13358,19-10-2026,PUR,F1276,Anil Sonawane,9205390359,Kalwan,Unhal,Golta,160,Bags,2700,215908,Deola centre,24/10/26,moisture,c2
+GV13387,2026-10-03,Purchase,F1108,Ramesh More,9419757897,Umrane,Garva,Chhatan,120,Bags,1530,91667,Chandwad centre,2026-10-06,moisture,C1
+GV13418,23-10-2026,Kharedi,F1413,Meena Pawar,9224221776,Deola,Summer,Golti,160,Gonya,1550,124309,,01-11-2026,chawl stock,C1
+GV13435,21-Oct-26,sale,,Shri Om Traders,,,Rabi,B grade,18000,Kg,2720,490189,Vashi,2-Nov-26,rejected 2 bags,
+GV13334,12-10-2026,purchase,F1072,Ramesh Sonawane,9467754416,Kalwan,Kharif Red,C,5,Qtl,1670,8360,Umrane centre,19-10-2026,,
+GV13315,19-Oct-26,Purchase,F1026,Sopan Holkar,,Lasalgaon,Garva,C,30,Bags,1700,25445,,21-10-2026,chawl stock,
+GV13312,28-Oct-26,PUR,F1355,Lata Thakare,9964832259,Vinchur,Rabi,Medium,10,Qtl,2570,25715,Chandwad centre,29-10-2026,,C2
+GV13347,14-10-2026,Purchase,F1196,Shankar Patil,9300153246,Vadner Bhairav,Lal,C,30,Bags,1570,23552,Umrane centre,,,
+GV13303,16-Oct-26,purchase,F1159,Meena Patil,9699604675,Satana,Summer,55mm+,3000,Kg,3150,94371,Deola centre,2026-11-06,chawl stock,C3
+GV13309,01-10-2026,PUR,F1328,Sanjay Deore,9715307232,Satana,Unhali,B grade,8000,Kg,2850,227691,Deola centre,10-10-2026,,
+GV13284,7-Oct-26,Kharedi,F1283,Sunita Bhamre,,Lasalgaon,Kharif Red,Super,4000,Kg,3070,122635,Chandwad centre,2026-10-14,chawl stock,C2
+GV13351,2026-10-11,purchase,,Dattatray Holkar,9240713573,Chandwad,Rabi,Small,2000,Kg,1570,31477,Deola centre,2026-10-18,rejected 2 bags,C2
+GV13394,02/10/26,PUR,F1134,Dattatray Holkar,9236520996,Niphad,Unhali,Medium,5,Qtl,2860,14315,,2026-10-17,,
+GV13282,2026-10-27,Purchase,F1006,Rohini Bhamre,,Malegaon Camp,Summer,55mm+,80,Qtl,3140,251439,Umrane centre,28-10-2026,advance adj,
+GV13329,2026-10-02,purchase,F1362,Anil Shinde,9633003020,Vinchur,Garva,Medium,40,Qtl,2660,106377,,05-10-2026,advance adj,Chawl-4
+GV13341,27/10/26,Kharedi,F1018,Sunita Pawar,9357771140,Vinchur,RED,Super,80,Gonya,3420,1369190,Umrane centre,08-11-2026,,C1
+GV13406,14/10/26,Purchase,F1295,Nana Jadhav,9696287793,Dabhadi,Lal,Super,100,Bags,3170,158689,Deola centre,2026-10-15,advance adj,c2
+GV13377,04-10-2026,PUR,F1197,Kishor Holkar,9373411133,Umrane,Unhal,Golta,20,Qtl,2710,54189,Umrane centre,05-10-2026,moisture,
+GV13376,10/10/26,PUR,F1228,Rajendra Sonawane,9246442815,Pimpalgaon Baswant,Kharif Red,55mm+,6000,Kg,3360,181672,Chandwad centre,17-Oct-26,,C2
+GV13273,23-10-2026,purchase,F1385,Rohini Thakare,9152410006,Satana,Unhal,B grade,160,Bags,2370,189864,Chandwad centre,01-11-2026,moisture,
+GV13323,02-10-2026,Kharedi,F1062,Balu Jadhav,9877960182,Dabhadi,Unhal,B,50,Qtl,2730,136506,Chandwad centre,9-Oct-26,,c2
+GV13280,11-10-2026,Kharedi,F1268,Ramesh Shinde,,Malegaon Camp,Red,Medium,15,Qtl,2820,42240,Umrane centre,18-10-2026,moisture,C1
+GV13366,09/10/26,Purchase,F1169,Rajendra Sonawane,,Niphad,Rabi,B grade,160,Bags,2580,206163,Chandwad centre,2026-10-24,advance adj,C2
+GV13335,27-10-2026,Purchase,F1391,Sanjay Kadam,,Niphad,Garva,Small,80,Qtl,1650,145559,Chandwad centre,27/10/26,,C3
+GV13365,23-10-2026,Purchase,F1397,Shankar Ahire,9620845999,Niphad,Unhal,55mm+,20,Qtl,31.92,63837,,23-10-2026,chawl stock,c2
+GV13291,21/10/26,PUR,F1008,Meena Shinde,9418827065,Niphad,Red,Golta,160,Bags,2470,197583,Deola centre,2026-10-24,,C2
+GV13313,15-10-2026,purchase,,Sunita Bhamre,9860751822,Kalwan,Lal,B,10,Bags,25.95,12974,Deola centre,27/10/26,,C1
+GV13410,23-10-2026,purchase,F1300,Rohini Shinde,9498910812,Deola,Summer,Golti,80,Bags,1620,64618,Umrane centre,26/10/26,rain damage,
+GV13296,28-10-2026,purchase,F1172,Pandurang Deore,9756807216,Kalwan,Unhal,Medium,100,Bags,2810,140253,,06-11-2026,rain damage,
+GV13393,30-10-2026,PUR,F1092,Kavita Holkar,9360412685,Dabhadi,Garva,Small,20,Bags,16.99,16989,,2-Nov-26,rejected 2 bags,C3
+GV13374,18/10/26,PUR,F1034,Anil Sonawane,9688232833,Deola,RED,Golta,25,Qtl,2360,58963,Umrane centre,21-Oct-26,advance adj,c2
+GV13348,11-Oct-26,Kharedi,F1264,Suresh Gaikwad,9232266503,Satana,Unhal,Gola,5,Qtl,3330,16637,Deola centre,12-10-2026,,C3
+GV13451,2026-10-10,sale,B06,Shri Om Traders,,,Unhali,A,720,Bags,3170,1139690,Vashi,12-10-2026,advance adj,
+GV13436,21-10-2026,sale,B01,Lasalgaon Export House,,,Red,Medium,480,Qtl,2700,1294156,Pimpalgaon Baswant,24-Oct-26,rejected 2 bags,
+GV13332,04/10/26,PUR,F1024,Rohini Jadhav,9282728207,Pimpalgaon Baswant,RED,Chhatan,20,Bags,1570,15704,Chandwad centre,7-Oct-26,moisture,
+GV13281,28/10/26,Purchase,F1079,Kavita Kadam,9803396186,Pimpalgaon Baswant,Kharif Red,Golti,80,Bags,1590,63778,Deola centre,31-10-2026,rejected 2 bags,C3
+GV13272,5-Oct-26,purchase,F1310,Suresh Gaikwad,9217871063,Umrane,Summer,Golta,8000,Kg,2770,221481,Umrane centre,26-10-2026,,C3
+GV13297,28/10/26,purchase,,Prakash Kadam,9327464203,Malegaon Camp,Garva,Super,20,Qtl,31.63,63252,,25-10-2026,advance adj,C3
+GV13392,02-10-2026,PUR,F1202,Meena Patil,,Umrane,Unhal,Gola,60,Qtl,28.56,171372,Deola centre,02-10-2026,rain damage,Chawl-4
+GV13294,31/10/26,purchase,F1175,Ganesh Gaikwad,9918102691,Dabhadi,RED,A grade,80,Qtl,33.95,271624,Deola centre,21-11-2026,,C3
+GV13411,08-10-2026,Purchase,F1085,Meena Deore,,Malegaon Camp,Red,Small,20,Bags,1690,16890,Deola centre,2026-10-10,rejected 2 bags,Chawl-4
+GV13287,24-Oct-26,Kharedi,,Vijay Kadam,9435226930,Malegaon Camp,Rabi,B,3000,Kg,2550,76497,Chandwad centre,27-10-2026,moisture,Chawl-4
+GV13412,06-10-2026,purchase,F1050,Shivaji Deore,9150453869,Malegaon Camp,Garva,Small,30,Qtl,17.82,53446,Umrane centre,27/10/26,advance adj,C2
+GV13321,18-Oct-26,Kharedi,F1118,Usha Pawar,9108001696,Malegaon Camp,Unhali,Medium,50,Bags,2460,61600,Deola centre,08-11-2026,,
+GV13264,26/10/26,purchase,F1203,Meena Gaikwad,9238050713,Lasalgaon,Garva,Gola,10,Qtl,3280,32837,Chandwad centre,29-10-2026,advance adj,
+GV13266,08-10-2026,PUR,F1277,Pandurang Thakare,9893288373,Kalwan,Kharif Red,B,10,Bags,2690,13456,Deola centre,20-10-2026,,
+GV13408,29/10/26,PUR,F1363,Savita More,9616212036,Niphad,Kharif Red,C,80,Qtl,1800,143635,Chandwad centre,29-10-2026,rain damage,C1
+GV13333,28-10-2026,PUR,F1227,Dattatray More,9495785753,Satana,Red,A grade,5,Qtl,30.39,15194,,30-10-2026,,c2
+GV13384,31/10/26,Purchase,F1374,Lata Thakare,9839368325,Pimpalgaon Baswant,Rabi,B,2000,Kg,23.67,47337,Umrane centre,02-11-2026,,
+GV13386,27-10-2026,PUR,F1193,Shankar Shewale,,Kalwan,Kharif Red,B,8000,Kg,27.42,219349,Deola centre,11-Nov-26,rejected 2 bags,
+GV13449,5-Oct-26,Sale,,Bangladesh Agro Exports,,,Kharif Red,Small,90,Qtl,1640,147871,LASALGAON APMC,26-10-2026,,
+GV13385,20-Oct-26,purchase,F1233,Savita Jadhav,,Pimpalgaon Baswant,Rabi,Golta,30,Gonya,2400,35939,Chandwad centre,2026-10-20,moisture,
+GV13298,01-10-2026,Kharedi,F1323,Savita Thakare,9562766975,Lasalgaon,RED,Golti,60,Bags,17.22,51667,Chandwad centre,2-Oct-26,,
+GV13265,28-Oct-26,purchase,F1202,Meena Patil,9352520587,Umrane,Garva,Chhatan,80,Bags,1600,6396,Umrane centre,06-11-2026,,c2
+GV13454,27-10-2026,Sale,B04,Mumbai Vashi Commission Agent,,,Red,55mm+,240,Bags,3070,368719,Direct (export),03/11/26,moisture,
+GV13271,11-Oct-26,PUR,F1018,Sunita Pawar,9357771140,Vinchur,Red,55mm+,100,Gonya,3280,164183,Deola centre,26-10-2026,,C3
+GV13304,23/10/26,purchase,F1198,Sopan More,9343538041,Lasalgaon,RED,Golti,1000,Kg,1530,15254,,28-10-2026,rejected 2 bags,C2
+GV13416,22-Oct-26,purchase,F1071,Kavita Patil,9894337672,Vinchur,Lal,Golti,5,Qtl,16.79,8393,,06-11-2026,,C1
+GV13442,22-10-2026,Sale,B04,Om Sai Onion Co,,,Unhal,A,180,Qtl,3300,593549,Direct (export),24/10/26,advance adj,
+GV13396,28-10-2026,Kharedi,F1266,Prakash Shewale,9461137326,Kalwan,Unhal,Golta,50,Qtl,26.31,131526,Deola centre,02/11/26,moisture,C3
+GV13437,9-Oct-26,Vikri,B06,Mumbai Vashi Commission Agent,,,Summer,Chhatan,240,Qtl,1750,420265,Pimpalgaon,12-10-2026,rain damage,
+GV13395,8-Oct-26,Purchase,F1280,Ramesh Kadam,9121454424,Kalwan,Rabi,A grade,120,Bags,3280,196553,Umrane centre,,,Chawl-4
+GV13356,9-Oct-26,Purchase,F1296,Rajendra More,9597130699,Malegaon Camp,Unhal,Medium,60,Gonya,2880,86310,Umrane centre,21-10-2026,moisture,Chawl-4
+GV13450,3-Oct-26,Vikri,B01,Bangladesh Agro Exports,,,RED,Chhatan,30,Qtl,18.08,59655,Lasalgaon,6-Oct-26,rejected 2 bags,
+GV13319,30-10-2026,PUR,F1308,Shankar Patil,9334254737,Malegaon Camp,Kharif Red,B grade,50,Qtl,2800,139965,Deola centre,2026-10-30,,C2
+GV13403,11-Oct-26,PUR,,Usha Sonawane,9631305898,Deola,Rabi,Golta,30,Bags,25.78,38672,,,rain damage,Chawl-4
+GV13441,06/10/26,Vikri,B05,Bangladesh Agro Exports,,,Lal,B,180,Qtl,3010,542506,Vashi,09-10-2026,moisture,
+GV13275,18-10-2026,PUR,F1303,Shankar Deore,9941822655,Satana,Red,Medium,50,Gonya,2830,70871,Deola centre,,rejected 2 bags,C3
+GV13362,04/10/26,Kharedi,F1008,Meena Shinde,9418827065,Niphad,Kharif Red,A,25,Qtl,3380,84610,Deola centre,,rain damage,C2
+GV13317,03/10/26,Kharedi,F1242,Sunita Bhamre,,Kalwan,RED,Super,4000,Kg,3060,122284,Umrane centre,10-10-2026,,C3
+GV13320,23-10-2026,purchase,F1300,Rohini Shinde,9498910812,Deola,Garva,Gola,60,Bags,3150,94388,,07/11/26,rain damage,
+GV13444,2026-10-21,SALE,B04,Lasalgaon Export House,,,RED,B,120,Qtl,2970,355855,Pimpalgaon Baswant,2026-11-05,moisture,
+GV13390,3-Oct-26,Kharedi,F1312,Anil Gaikwad,9160442694,Umrane,Summer,B,120,Bags,2420,145028,Deola centre,2026-10-24,rejected 2 bags,c2
+GV13318,08-10-2026,PUR,F1390,Usha Deore,9726618079,Niphad,Red,Golti,60,Gonya,1790,53694,,20-10-2026,advance adj,c2
+GV13300,03/10/26,Purchase,F1377,Mahesh Pawar,,Umrane,Unhali,B grade,20,Gonya,27.43,27429,Umrane centre,04-10-2026,,c2
+GV13357,2026-10-20,PUR,F1175,Ganesh Gaikwad,9918102691,Dabhadi,Red,Golti,40,Qtl,1730,69265,Deola centre,10/11/26,moisture,
+GV13352,12/10/26,purchase,F1284,Prakash Jadhav,9940037887,Chandwad,Rabi,Medium,60,Bags,26.43,79277,Umrane centre,19-10-2026,moisture,C3
+GV13361,25-10-2026,Purchase,F1382,Suresh Sonawane,9417223643,Kalwan,Red,Small,60,Bags,1510,45364,Chandwad centre,25-10-2026,rejected 2 bags,c2
+GV13268,31-10-2026,Purchase,F1125,Sunita Holkar,9534120010,Umrane,Red,55mm+,5000,Kg,3030,151417,,31-10-2026,,
+GV13324,2026-10-13,Purchase,F1404,Suresh Shinde,9161582984,Satana,Unhal,Golti,20,Bags,1540,15352,Chandwad centre,28-Oct-26,advance adj,c2
+GV13445,4-Oct-26,Vikri,,Mumbai Vashi Commission Agent,,,Lal,B grade,9000,Kg,27.96,251603,Chandwad,9-Oct-26,,
+GV13308,21/10/26,Kharedi,F1404,Suresh Shinde,9161582984,Satana,Garva,Chhatan,80,Qtl,16.47,131734,Chandwad centre,05-11-2026,advance adj,
+GV13402,18/10/26,purchase,F1365,Usha Sonawane,9631305898,Deola,Garva,Golta,40,Qtl,2490,99574,Deola centre,27-10-2026,rejected 2 bags,
+GV13285,22-Oct-26,purchase,F1230,Anil Shewale,9176430286,Kalwan,RED,Golta,160,Bags,2600,207815,Chandwad centre,2026-10-24,,
+GV13286,2026-10-19,PUR,F1308,Shankar Patil,9334254737,Malegaon Camp,RED,A grade,8000,Kg,33.22,265758,Umrane centre,20-10-2026,advance adj,
+GV13423,05/10/26,purchase,F1164,Nana Shinde,,Malegaon Camp,Garva,B grade,80,Qtl,2740,240803,Chandwad centre,05-10-2026,rejected 2 bags,C2
+GV13353,31/10/26,Kharedi,F1067,Rajendra Patil,9880848114,Deola,Unhali,Medium,15,Qtl,2850,42818,Chandwad centre,1-Nov-26,chawl stock,c2
+GV13267,12-10-2026,Purchase,F1018,Sunita Pawar,,Vinchur,Rabi,Chhatan,160,Bags,1510,121141,Deola centre,13-Oct-26,,c2
+GV13292,2026-10-28,purchase,F1081,Sanjay Thakare,9745553263,Dabhadi,Rabi,Small,160,Bags,1660,132608,,2026-11-06,rain damage,C1
+GV13425,2026-10-22,PUR,F1061,Lata Patil,,Malegaon Camp,Summer,55mm+,25,Qtl,2870,71714,Umrane centre,24-10-2026,,C3
+GV13346,2026-10-23,purchase,F1257,Nana Shewale,9356026199,Niphad,Garva,A grade,20,Qtl,32.86,65723,,30-10-2026,,
+GV13345,01/10/26,purchase,F1028,Ganesh Jadhav,9911584572,Dabhadi,Garva,Super,80,Bags,30.53,122114,Deola centre,04-10-2026,rain damage,C2
+GV13305,2026-10-15,Purchase,,Ganesh Patil,9379863996,Satana,RED,Golta,100,Bags,2420,121124,Umrane centre,20-10-2026,advance adj,Chawl-4
+GV13339,08-10-2026,PUR,F1041,Rajendra Ahire,9607446441,Dabhadi,RED,B,1000,Kg,24.99,24993,Umrane centre,13-10-2026,chawl stock,C2
+GV13314,24-Oct-26,Purchase,F1258,Meena Kadam,,Malegaon Camp,Summer,Chhatan,60,Bags,1550,46396,Umrane centre,05-11-2026,advance adj,C1
+GV13446,26-Oct-26,sale,B02,Lasalgaon Export House,,,Red,A,600,Bags,32.62,978508,Direct (export),2026-10-31,moisture,
+GV13299,02/10/26,purchase,F1368,Ramesh Deore,9825360876,Pimpalgaon Baswant,Kharif Red,Small,15,Qtl,1570,23513,Deola centre,09-10-2026,,
+GV13278,30-10-2026,Purchase,,Shankar Shewale,9424764463,Kalwan,Lal,55mm+,1000,Kg,3440,34365,Umrane centre,,rain damage,c2
+GV13420,14-10-2026,purchase,F1212,Sunita Sonawane,9176416841,Vinchur,RED,B grade,30,Qtl,2430,73023,Deola centre,2026-11-04,,c2
+GV13405,21/10/26,purchase,F1136,Meena Gaikwad,9432641847,Malegaon Camp,Unhal,Medium,100,Bags,2600,130134,Deola centre,24-Oct-26,rejected 2 bags,C2
+GV13293,10-10-2026,PUR,F1138,Dattatray Gaikwad,9326957512,Niphad,Rabi,Chhatan,80,Gonya,1710,68520,Deola centre,17-10-2026,rejected 2 bags,
+GV13389,2026-10-15,Purchase,,Lata Patil,9315916782,Vinchur,Unhal,Golta,80,Qtl,2390,191558,Chandwad centre,22-10-2026,chawl stock,
+GV13429,2026-10-27,Sale,B05,Mumbai Vashi Commission Agent,,,Red,Medium,480,Qtl,2770,1330802,Pimpalgaon Baswant,03-11-2026,rejected 2 bags,
+GV13301,03-10-2026,Purchase,F1248,Vijay Bhamre,9111548270,Chandwad,Kharif Red,Small,30,Qtl,1680,50269,Deola centre,2026-10-10,rejected 2 bags,C1
+GV13427,2026-10-16,purchase,F1239,Prakash Thakare,9938565935,Chandwad,Red,Golta,25,Qtl,2860,71599,Chandwad centre,19-10-2026,rain damage,Chawl-4
+GV13426,28-10-2026,PUR,F1084,Rohini Kadam,9865651913,Chandwad,Summer,Medium,50,Qtl,2560,127767,,2026-10-29,advance adj,C1
+GV13294,31/10/26,purchase,F1175,Ganesh Gaikwad,9918102691,Dabhadi,RED,A grade,80,Qtl,33.95,271624,Deola centre,21-11-2026,,C3
+GV13369,25-10-2026,PUR,F1302,Kishor Shewale,9884757641,Pimpalgaon Baswant,Unhal,Golti,6000,Kg,1570,94008,Chandwad centre,28/10/26,rain damage,c2
+GV13302,2026-10-28,purchase,F1226,Rajendra Sonawane,9538147024,Niphad,Red,Small,50,Qtl,16.91,84556,,31-10-2026,moisture,C3
+GV13343,2026-10-01,PUR,F1418,Shankar Thakare,9763695935,Lasalgaon,Red,Chhatan,60,Bags,1810,54153,,2026-10-22,,c2
+GV13364,06-10-2026,Purchase,F1075,Vijay Sonawane,9727636008,Deola,Rabi,Golti,40,Bags,1690,33866,Umrane centre,,rain damage,C2
+GV13277,11-Oct-26,PUR,F1222,Anil Holkar,9864249533,Vadner Bhairav,Unhali,Small,120,Bags,1520,91027,,,,Chawl-4
+GV13404,13-Oct-26,Purchase,F1295,Nana Jadhav,9696287793,Dabhadi,RED,C,1500,Kg,17.62,26434,Deola centre,13/10/26,moisture,Chawl-4
+GV13336,2026-10-24,PUR,F1214,Rajendra Kadam,9511209001,Deola,Unhal,B grade,25,Qtl,2850,71301,Chandwad centre,,,
+GV13373,6-Oct-26,PUR,F1042,Usha Jadhav,9622034101,Niphad,Lal,55mm+,40,Qtl,3460,138222,,2026-10-06,moisture,C1
+GV13417,29-10-2026,purchase,F1326,Mahesh Patil,9618345462,Satana,RED,Medium,40,Qtl,2720,108723,Deola centre,10-Nov-26,moisture,c2
+GV13290,2026-10-15,purchase,F1385,Rohini Thakare,,Satana,Red,Chhatan,50,Bags,1760,43993,Chandwad centre,05-11-2026,,C3
+GV13379,06-10-2026,PUR,F1380,Lata More,9965927688,Lasalgaon,Summer,Super,6000,Kg,3070,1842280,Umrane centre,11-10-2026,,c2
+GV13342,20-10-2026,purchase,F1221,Ganesh Sonawane,9189446712,Malegaon Camp,Garva,C,40,Qtl,15.82,63284,Chandwad centre,25-10-2026,rain damage,c2
+GV13331,22-10-2026,purchase,,Vijay Sonawane,9727636008,Deola,Kharif Red,Medium,120,Bags,2390,143669,Umrane centre,25-Oct-26,chawl stock,C1
+GV13350,2026-10-02,Kharedi,F1305,Rohini Bhamre,9493760065,Niphad,Summer,B grade,160,Bags,2820,225663,Umrane centre,3-Oct-26,chawl stock,c2
+GV13398,14-10-2026,PUR,F1295,Nana Jadhav,,Dabhadi,Lal,C,40,Gonya,17.81,35624,Chandwad centre,15/10/26,moisture,C1
+GV13431,2026-10-14,sale,B06,Mumbai Vashi Commission Agent,,,Lal,C,30,Qtl,1630,48993,LASALGAON APMC,2026-10-15,,
+GV13316,19-10-2026,Purchase,F1227,Dattatray More,9495785753,Satana,Red,Gola,8000,Kg,2970,237701,Chandwad centre,09/11/26,,c2
+GV13452,18/10/26,SALE,B02,Bangladesh Agro Exports,,,Rabi,B,90,Qtl,2900,261418,Pimpalgaon,27-10-2026,moisture,
+GV13432,27/10/26,Sale,B04,Mumbai Vashi Commission Agent,,,Red,C,120,Bags,1660,99319,Vashi,17-11-2026,,
+GV13453,28/10/26,Vikri,B02,Shri Om Traders,,,Rabi,Small,240,Qtl,18.04,432897,Pimpalgaon,,,
+GV13283,23/10/26,Purchase,F1073,Ramesh Holkar,9255386035,Vadner Bhairav,Rabi,B grade,120,Bags,2780,166735,,,,C3
+GV13276,19/10/26,purchase,F1378,Prakash Thakare,9259429853,Kalwan,Lal,Gola,25,Qtl,29.79,74474,,2026-10-20,rejected 2 bags,C2
+GV13409,01/10/26,PUR,F1273,Vijay More,9290944845,Chandwad,Garva,B,15,Qtl,2530,37917,Deola centre,08-10-2026,advance adj,c2
+GV13289,16-10-2026,purchase,F1310,Suresh Gaikwad,9217871063,Umrane,Red,Golti,60,Bags,17.15,51462,Umrane centre,19/10/26,rain damage,Chawl-4
+GV13382,14-Oct-26,PUR,F1162,Anil Bhamre,9588093569,Niphad,RED,C,10,Qtl,1680,16780,,,,C2
+GV13349,24/10/26,purchase,F1063,Sopan Shinde,9454998152,Chandwad,RED,B,20,Qtl,2540,50895,,2026-10-25,advance adj,
+GV13307,2026-10-24,PUR,F1218,Ramesh Patil,9200692173,Chandwad,Unhal,Super,160,Bags,2960,236473,Chandwad centre,31/10/26,advance adj,c2
+GV13335,27-10-2026,Purchase,F1391,Sanjay Kadam,,Niphad,Garva,Small,80,Qtl,1650,145559,Chandwad centre,27/10/26,,C3
+GV13368,07-10-2026,Kharedi,F1023,Rajendra Jadhav,9551483231,Vadner Bhairav,Red,Super,60,Qtl,3070,184493,Deola centre,09-10-2026,,
+GV13421,09/10/26,purchase,F1409,Rohini Sonawane,,Vinchur,Red,Super,40,Bags,3370,67306,Umrane centre,14-10-2026,chawl stock,c2
+GV13269,28-10-2026,purchase,F1026,Sopan Holkar,9590978991,Lasalgaon,Unhal,B grade,5000,Kg,2530,126579,Chandwad centre,2026-10-30,advance adj,c2
+GV13367,2026-10-08,Purchase,F1359,Meena Kadam,9241169155,Umrane,Summer,A,5,Qtl,3150,15766,Chandwad centre,05-10-2026,,Chawl-4
+GV13360,26/10/26,purchase,,Ganesh Ahire,,Satana,RED,B,40,Bags,2850,56934,Chandwad centre,,rejected 2 bags,
+GV13388,20-10-2026,purchase,F1214,Rajendra Kadam,9511209001,Deola,Red,Gola,40,Gonya,2990,59861,Umrane centre,21-Oct-26,chawl stock,
+GV13375,19-10-2026,Kharedi,F1195,Lata Jadhav,,Vinchur,Red,B grade,60,Qtl,2670,160083,,9-Nov-26,moisture,C2
+GV13328,2026-10-02,Purchase,F1184,Kishor Gaikwad,9125868147,Niphad,Kharif Red,Small,160,Bags,1490,119577,,,,
+GV13274,18-10-2026,Kharedi,F1117,Sunita Holkar,9551078580,Satana,Garva,Super,10,Bags,3410,17060,Chandwad centre,18-10-2026,,C1
+GV13330,07-10-2026,Kharedi,F1093,Savita Pawar,9477006641,Pimpalgaon Baswant,Unhali,Small,4000,Kg,1510,60307,Chandwad centre,22/10/26,,C1
+GV13448,04/10/26,SALE,B01,Shri Om Traders,,,Unhali,C,60,Qtl,1640,98597,LASALGAON APMC,11-10-2026,advance adj,
+GV13433,20-10-2026,sale,B01,Mumbai Vashi Commission Agent,,,Rabi,B grade,60,Bags,2960,88888,Pimpalgaon,21/10/26,rejected 2 bags,
+GV13380,2026-10-19,PUR,F1207,Shankar Ahire,9882771264,Pimpalgaon Baswant,Summer,Golta,10,Gonya,2840,14188,Deola centre,22-10-2026,rejected 2 bags,C2
+GV13311,30/10/26,Kharedi,F1088,Anil Shinde,9672742839,Satana,Unhal,Medium,5,Qtl,2820,14122,Chandwad centre,2026-11-20,rain damage,C2
+GV13399,2026-10-29,Kharedi,F1257,Nana Shewale,9356026199,Niphad,RED,Golta,60,Qtl,2530,152099,Deola centre,01-11-2026,chawl stock,Chawl-4
+GV13383,11/10/26,Purchase,F1196,Shankar Patil,9300153246,Vadner Bhairav,Garva,Gola,6000,Kg,3070,184185,Umrane centre,13-Oct-26,rejected 2 bags,C2
+GV13422,10-Oct-26,PUR,F1085,Meena Deore,9997156329,Malegaon Camp,Unhal,C,500,Kg,17.24,8618,Deola centre,10-10-2026,advance adj,c2
+GV13338,20-Oct-26,purchase,F1037,Balu Deore,,Vinchur,Unhal,Medium,10,Qtl,24.66,24663,Umrane centre,2026-10-21,moisture,c2
+GV13310,2026-10-10,PUR,F1348,Balu Sonawane,9379345218,Pimpalgaon Baswant,Unhal,Super,100,Bags,31.16,155782,,2026-10-13,,c2
+GV13327,10-10-2026,Purchase,F1322,Ganesh Ahire,9243437358,Umrane,Unhal,Gola,8000,Kg,3240,258851,Chandwad centre,25-Oct-26,,C2
+GV13391,2026-10-27,Purchase,F1209,Ramesh Sonawane,,Vadner Bhairav,Unhal,Golti,80,Bags,15.5,62001,Deola centre,08-11-2026,advance adj,
+GV13322,2026-10-05,PUR,F1032,Lata Sonawane,9305981743,Niphad,Summer,Gola,30,Qtl,3460,103897,Deola centre,14-10-2026,chawl stock,Chawl-4

@@ -1,0 +1,35 @@
+##TYPES OF DATA
+
+1.Based on the Measurement:
+A.Qualitative(Categorical)
+i.Nominal
+ii.Ordinal
+
+B.Quantitative(Numerical)
+i.Discrete 
+ii.Continuous
+
+2.Types of Data Based on Structure:
+A. Structured Data
+B. Unstructured
+C. Semi-structured
+D. Time series data
+E. Spatial Data/Geospatial Data
+ 
+3.Types of Data based on source
+A.Primary Data
+B.Secondary Data
+
+4.Types of Data in Analytics Contexts
+A.Big Data(5Vs- Volume, Velocity, Variety, Veracity, Value)
+B.Meta Data:
+  1.Descriptive Metadata
+  2.Structural Metadata
+  3.Administrative Metadata
+  4.Provenance Metadata
+
+##Types of Data Analytics
+1.Descriptive Analysis
+2.Diagnostic Analysis
+3.Predictive Analysis
+4.Prescriptive Analysis

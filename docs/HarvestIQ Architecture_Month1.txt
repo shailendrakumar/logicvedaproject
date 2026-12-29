@@ -1,0 +1,19 @@
+#HarvestIQ Proposed Architecture:
+
+1. Data Sources:
+(12 monthly transaction exports)
+2. Data Ingestion
+(Python-Pandas/Polars)
+3. Data Cleaning and Validation(Data Preprocessing)
+(Data Parsing, Category mapping, Unit conversion, Duplicate detection)
+4. Analytical Storage
+(Parquet files, DuckDB, SQL dimensional table)
+5. Analytics
+(EDA, KPIs, Commission, MSP, Moisture, Payments)
+6. Testing
+(Data Validation., SQL tests, Business rule tests)
+7. Dashboard(Streamlit/PowerBI)
+(Interactive filters, Graphs, Tables, Business Reports)
+8. Deployment
+(Docker, Test Server, GitHub Actions, Reproducible pipeline)
+9. Business Users

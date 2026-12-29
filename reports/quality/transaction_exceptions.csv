@@ -1,0 +1,136 @@
+ROW_REF,TXN_NO,TXN_DATE,SOURCE_FILE,SOURCE_MONTH,EXCEPTION_TYPE,REASON
+GVFPC_txn_2025_12.csv::000005,GV10046,16-Dec-25,GVFPC_txn_2025_12.csv,2025_12,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2025_12.csv::000007,GV10005,2025-12-19,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000027,GV10164,21-12-2025,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000034,GV10110,2025-12-17,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000039,GV10164,21-12-2025,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000045,GV10080,11-12-2025,GVFPC_txn_2025_12.csv,2025_12,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2025_12.csv::000053,GV10210,18/12/25,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000066,GV10080,11-12-2025,GVFPC_txn_2025_12.csv,2025_12,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2025_12.csv::000085,GV10017,23/12/25,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000120,GV10017,23/12/25,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000127,GV10210,18/12/25,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000136,GV10005,2025-12-19,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000173,GV10210,18/12/25,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2025_12.csv::000196,GV10046,16-Dec-25,GVFPC_txn_2025_12.csv,2025_12,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2025_12.csv::000243,GV10110,2025-12-17,GVFPC_txn_2025_12.csv,2025_12,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_01.csv::000003,GV10253,30-Jan-26,GVFPC_txn_2026_01.csv,2026_01,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_01.csv::000010,GV10394,31-01-2026,GVFPC_txn_2026_01.csv,2026_01,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_01.csv::000119,GV10268,6-Jan-26,GVFPC_txn_2026_01.csv,2026_01,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_01.csv::000124,GV10394,31-01-2026,GVFPC_txn_2026_01.csv,2026_01,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_01.csv::000249,GV10268,6-Jan-26,GVFPC_txn_2026_01.csv,2026_01,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_01.csv::000279,GV10253,30-Jan-26,GVFPC_txn_2026_01.csv,2026_01,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000001,GV10636,02/02/26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000016,GV10633,24-Feb-26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000051,GV10738,25-02-2026,GVFPC_txn_2026_02.csv,2026_02,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_02.csv::000054,GV10611,7-Feb-26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000059,GV10738,25-02-2026,GVFPC_txn_2026_02.csv,2026_02,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_02.csv::000064,GV10779,26/02/26,GVFPC_txn_2026_02.csv,2026_02,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_02.csv::000102,GV10789,2026-02-19,GVFPC_txn_2026_02.csv,2026_02,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_02.csv::000113,GV10662,26/02/26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000177,GV10779,26/02/26,GVFPC_txn_2026_02.csv,2026_02,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_02.csv::000201,GV10763,28-Feb-26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000234,GV10633,24-Feb-26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000252,GV10763,28-Feb-26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000292,GV10636,02/02/26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000298,GV10789,2026-02-19,GVFPC_txn_2026_02.csv,2026_02,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_02.csv::000318,GV10662,26/02/26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_02.csv::000319,GV10611,7-Feb-26,GVFPC_txn_2026_02.csv,2026_02,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_03.csv::000038,GV11002,2026-03-30,GVFPC_txn_2026_03.csv,2026_03,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_03.csv::000046,GV11287,11-Mar-26,GVFPC_txn_2026_03.csv,2026_03,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_03.csv::000050,GV11002,2026-03-30,GVFPC_txn_2026_03.csv,2026_03,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_03.csv::000103,GV10942,08/03/26,GVFPC_txn_2026_03.csv,2026_03,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_03.csv::000130,GV11123,28-Mar-26,GVFPC_txn_2026_03.csv,2026_03,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_03.csv::000147,GV11032,2026-03-28,GVFPC_txn_2026_03.csv,2026_03,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_03.csv::000197,GV11123,28-Mar-26,GVFPC_txn_2026_03.csv,2026_03,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_03.csv::000206,GV11032,2026-03-28,GVFPC_txn_2026_03.csv,2026_03,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_03.csv::000285,GV10942,08/03/26,GVFPC_txn_2026_03.csv,2026_03,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_03.csv::000305,GV11287,11-Mar-26,GVFPC_txn_2026_03.csv,2026_03,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_03.csv::000308,GV11127,09/03/26,GVFPC_txn_2026_03.csv,2026_03,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_03.csv::000384,GV11127,09/03/26,GVFPC_txn_2026_03.csv,2026_03,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_04.csv::000025,GV11455,12-Apr-26,GVFPC_txn_2026_04.csv,2026_04,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_04.csv::000065,GV11423,27-Apr-26,GVFPC_txn_2026_04.csv,2026_04,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_04.csv::000097,GV11349,14-Apr-26,GVFPC_txn_2026_04.csv,2026_04,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_04.csv::000142,GV11349,14-Apr-26,GVFPC_txn_2026_04.csv,2026_04,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_04.csv::000190,GV11455,12-Apr-26,GVFPC_txn_2026_04.csv,2026_04,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_04.csv::000287,GV11423,27-Apr-26,GVFPC_txn_2026_04.csv,2026_04,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_04.csv::000336,GV11422,2026-04-04,GVFPC_txn_2026_04.csv,2026_04,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_04.csv::000371,GV11422,2026-04-04,GVFPC_txn_2026_04.csv,2026_04,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000022,GV11965,06-05-2026,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000059,GV11844,2026-05-13,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000067,GV12057,1-May-26,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000082,GV11676,04-05-2026,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000147,GV12057,1-May-26,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000155,GV11965,06-05-2026,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000159,GV11844,2026-05-13,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000241,GV12086,7-May-26,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000313,GV11676,04-05-2026,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000320,GV11687,2026-05-28,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000353,GV12086,7-May-26,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_05.csv::000358,GV11687,2026-05-28,GVFPC_txn_2026_05.csv,2026_05,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_06.csv::000048,GV12237,21-06-2026,GVFPC_txn_2026_06.csv,2026_06,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_06.csv::000070,GV12397,2026-06-30,GVFPC_txn_2026_06.csv,2026_06,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_06.csv::000142,GV12348,3-Jun-26,GVFPC_txn_2026_06.csv,2026_06,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_06.csv::000146,GV12348,3-Jun-26,GVFPC_txn_2026_06.csv,2026_06,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_06.csv::000231,GV12342,29/06/26,GVFPC_txn_2026_06.csv,2026_06,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_06.csv::000249,GV12397,2026-06-30,GVFPC_txn_2026_06.csv,2026_06,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_06.csv::000254,GV12237,21-06-2026,GVFPC_txn_2026_06.csv,2026_06,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_06.csv::000332,GV12342,29/06/26,GVFPC_txn_2026_06.csv,2026_06,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000004,GV12661,1-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000009,GV12519,22-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000012,GV12573,28/07/26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000014,GV12463,2026-07-18,GVFPC_txn_2026_07.csv,2026_07,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_07.csv::000050,GV12776,2026-07-08,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000066,GV12556,19-07-2026,GVFPC_txn_2026_07.csv,2026_07,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_07.csv::000082,GV12463,2026-07-18,GVFPC_txn_2026_07.csv,2026_07,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_07.csv::000106,GV12738,24-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000152,GV12738,24-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000198,GV12776,2026-07-08,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000209,GV12638,2-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000221,GV12556,19-07-2026,GVFPC_txn_2026_07.csv,2026_07,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_07.csv::000249,GV12519,22-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000265,GV12709,24-07-2026,GVFPC_txn_2026_07.csv,2026_07,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_07.csv::000275,GV12573,28/07/26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000289,GV12709,24-07-2026,GVFPC_txn_2026_07.csv,2026_07,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_07.csv::000297,GV12661,1-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_07.csv::000321,GV12638,2-Jul-26,GVFPC_txn_2026_07.csv,2026_07,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_08.csv::000031,GV12930,12/08/26,GVFPC_txn_2026_08.csv,2026_08,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_08.csv::000032,GV12938,01-08-2026,GVFPC_txn_2026_08.csv,2026_08,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_08.csv::000051,GV12996,2026-08-21,GVFPC_txn_2026_08.csv,2026_08,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_08.csv::000066,GV12891,2026-08-10,GVFPC_txn_2026_08.csv,2026_08,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_08.csv::000151,GV12930,12/08/26,GVFPC_txn_2026_08.csv,2026_08,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_08.csv::000208,GV12938,01-08-2026,GVFPC_txn_2026_08.csv,2026_08,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_08.csv::000210,GV12891,2026-08-10,GVFPC_txn_2026_08.csv,2026_08,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_08.csv::000213,GV12996,2026-08-21,GVFPC_txn_2026_08.csv,2026_08,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000025,GV13066,13-09-2026,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000033,GV13152,2026-09-10,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000109,GV13137,25-09-2026,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000115,GV13137,25-09-2026,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000119,GV13248,19-09-2026,GVFPC_txn_2026_09.csv,2026_09,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_09.csv::000149,GV13200,23-09-2026,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000155,GV13152,2026-09-10,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000178,GV13066,13-09-2026,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000203,GV13200,23-09-2026,GVFPC_txn_2026_09.csv,2026_09,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_09.csv::000209,GV13248,19-09-2026,GVFPC_txn_2026_09.csv,2026_09,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_10.csv::000011,GV13293,10-10-2026,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000015,GV13330,07-10-2026,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000021,GV13284,7-Oct-26,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000037,GV13391,2026-10-27,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000051,GV13284,7-Oct-26,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000064,GV13335,27-10-2026,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000080,GV13294,31/10/26,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000141,GV13293,10-10-2026,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000147,GV13294,31/10/26,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000175,GV13335,27-10-2026,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000185,GV13330,07-10-2026,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_10.csv::000196,GV13391,2026-10-27,GVFPC_txn_2026_10.csv,2026_10,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000019,GV13526,28-11-2026,GVFPC_txn_2026_11.csv,2026_11,CONFLICTING_TRANSACTION_ID,Transaction ID is associated with multiple distinct source rows.
+GVFPC_txn_2026_11.csv::000046,GV13585,04-11-2026,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000067,GV13585,04-11-2026,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000105,GV13526,28-11-2026,GVFPC_txn_2026_11.csv,2026_11,CONFLICTING_TRANSACTION_ID; POSSIBLE_TEST_OR_DEMO_RECORD,Transaction ID is associated with multiple distinct source rows.; A test/demo indicator was detected in a private source field.
+GVFPC_txn_2026_11.csv::000109,GV13470,18-Nov-26,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000145,GV13650,2026-11-11,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000167,GV13470,18-Nov-26,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000176,GV13513,22-Nov-26,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000192,GV13513,22-Nov-26,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.
+GVFPC_txn_2026_11.csv::000201,GV13650,2026-11-11,GVFPC_txn_2026_11.csv,2026_11,EXACT_DUPLICATE_ROW,All original transaction fields match another row.

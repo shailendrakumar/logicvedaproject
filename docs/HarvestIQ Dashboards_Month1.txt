@@ -1,0 +1,18 @@
+#10 Pages of interactive dashboard
+Page 1: Executive overview
+Page 2: Transaction Analysis
+Page 3: Govt. vs Private Business Analysis
+Page 4: Commission Analysis
+Page 5: MSP Analysis
+Page 6: Basmati Price Analysis
+Page 7: Moisture Analysis
+Page 8: Payment Analysis
+Page 9: Market Arrivals Analysis
+Page 10: Data Quality and Validation
+
+Implementation: Streamlit or Power BI Dashboard
+Deployment: Streamlit, Flask, FastAPI
+Workstreams:
+1. Data Engineering
+2. Business Analytics
+3. Application Development

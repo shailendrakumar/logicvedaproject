@@ -1,0 +1,22 @@
+#Step by step implementation 
+Phase 1: Data Acquisition and ingestion
+Step 1: Import the libraries and load the datasets
+Step 2: Create an ingestion report
+
+Data Preprocessing and cleaning:
+1.Handling inconsistent dates
+2.Standardizing the transaction types
+3.Converting quantities into quintals
+4.Cleaning moisture values
+
+EDA(Exploratory Data Analysis)
+1.Dataset structure
+2.Missing value analysis
+3.Transaction type distribution
+4.Crop distribution
+5.Monthly transaction trend
+6.Price distribution
+7.Outlier detection
+8.Correlation analysis
+
+Dashboard Development
